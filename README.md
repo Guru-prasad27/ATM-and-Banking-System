@@ -1,7 +1,7 @@
 # ATM-AND-BANKING-SYSTEM
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040104
+# Name: Guru Prasad D.R.
+# Date 07/12/2026
 
 
 # AIM:
@@ -50,6 +50,8 @@ Specifying the context and requirements of a system
 
 
 
+<img width="582" height="627" alt="Screenshot 2026-12-07 162014" src="https://github.com/user-attachments/assets/67950604-9c6e-4cc0-ae9f-b211b4dc7e18" />
+
 
 
 
@@ -68,6 +70,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="586" height="602" alt="Screenshot 2026-12-07 162028" src="https://github.com/user-attachments/assets/a1f8289f-b509-4c51-940b-63668a84c980" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -76,7 +79,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
-
+<img width="412" height="453" alt="Screenshot 2026-12-07 162051" src="https://github.com/user-attachments/assets/4abbfafa-5920-47a5-8634-a4b9e061ef53" />
 
 
 # PACKAGE DIAGRAM:
@@ -90,6 +93,8 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+
+<img width="390" height="312" alt="Screenshot 2026-12-07 162058" src="https://github.com/user-attachments/assets/e0966720-a093-443f-a71f-14786dbaa5c5" />
 
 
 
@@ -107,6 +112,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="386" height="475" alt="Screenshot 2026-12-07 162039" src="https://github.com/user-attachments/assets/478e595f-0d89-40ac-bae8-293e4f77ba52" />
 
 
 
@@ -115,6 +121,8 @@ Describe the steps performed in a UML use case.
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
+
+<img width="412" height="305" alt="Screenshot 2026-12-07 162108" src="https://github.com/user-attachments/assets/be4f763d-0199-4104-b7d1-250048de6aa4" />
 
 
 # BENEFITS OF SEQUENCE DIAGRAM
